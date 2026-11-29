@@ -82,6 +82,10 @@ Upload de arquivos grandes sem travar o sistema, processamento automático do v�
 
 **Entregáveis:** upload de até 10GB funcional, processamento automático do vídeo, streaming funcionando, URLs únicas geradas.
 
+**Subprojetos:** `nestjs-project` (API, worker de vídeo e infraestrutura em Docker).
+
+**Fora do escopo:** interface de vídeo no frontend (`next-frontend`) — telas de upload, acompanhamento de status e player ficam para fases futuras; nesta fase o lado frontend das decisões Cross-layer é apenas contrato da API.
+
 ---
 
 ### Fase 04 — Gerenciamento de Vídeos e Canal
